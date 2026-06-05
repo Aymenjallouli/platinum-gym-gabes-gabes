@@ -1,0 +1,22 @@
+{
+  "place_id": "ChIJNUNw_AtvVRIRv9FvKy5YnGs",
+  "name": "Platinum Gym Gabes",
+  "category": "Salle de gym",
+  "city": "gabes",
+  "address": "V39X+CFV, Rue Salah Eddine El Ayoubi, Gabès, Tunisie",
+  "phone": "+216 48 000 505",
+  "whatsapp": "21648000505",
+  "rating": 4.5,
+  "reviews_count": 28,
+  "hours": "vendredi: 06:00–22:00 · samedi: 08:00–20:00 · dimanche: 08:00–18:00 · lundi: 06:00–22:00 · mardi: 06:00–22:00 · mercredi: 06:00–22:00 · jeudi: 06:00–22:00",
+  "has_website": false,
+  "description": "",
+  "services": [],
+  "photos": [
+    "https://lh3.googleusercontent.com/gps-cs-s/APNQkAGwzCAj_Yagg77DZvmA3F65Wx8Q7dKfNC8Pt3PRbzFUDibYbPM0eUvDLK6-zbOKo99hP7HKcBqa2ytMAp5-iUJs6cgEl_fwefgRgRdLt453ZgrpCIeHMxMKqnkP4WnFrDR_Cvx61kW5IXA=w1000-h1000-c-n"
+  ],
+  "reviews": [],
+  "maps_query": "V39X+CFV, Rue Salah Eddine El Ayoubi, Gabès, Tunisie",
+  "maps_uri": "https://www.google.com/maps/place/?q=place_id:ChIJNUNw_AtvVRIRv9FvKy5YnGs",
+  "_score": 126
+}
